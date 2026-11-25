@@ -6,6 +6,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions: [Sem
 
 ## [Unreleased]
 
+- **Moved into the integration.** Since eq3_max 0.11.0 the card ships with the integration;
+  further development and the changelog live there
+  ([eq3_max](https://github.com/ma-schmitz/eq3_max)). This repository stays at 0.1.7.
+
 ## [0.1.7] – 2026-11-20
 
 ### Changed

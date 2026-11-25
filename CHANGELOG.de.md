@@ -6,6 +6,10 @@ Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionier
 
 ## [Unreleased]
 
+- **Umzug in die Integration.** Die Karte wird seit eq3_max 0.11.0 mit der Integration
+  ausgeliefert; die weitere Entwicklung und das Changelog stehen dort
+  ([eq3_max](https://github.com/ma-schmitz/eq3_max)). Dieses Repository bleibt bei 0.1.7.
+
 ## [0.1.7] – 2026-11-20
 
 ### Geändert

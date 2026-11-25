@@ -2,6 +2,18 @@
 
 [English](README.md) · **Deutsch**
 
+> **Die Karte ist umgezogen.** Seit **eq3_max 0.11.0** wird sie mit der Integration
+> [eq3_max](https://github.com/ma-schmitz/eq3_max) ausgeliefert und von ihr selbst als
+> Dashboard-Ressource eingetragen. Dieses Repository wird nicht mehr weiterentwickelt; 0.1.7 ist
+> der letzte Stand hier.
+>
+> **Umstieg:** eq3_max auf 0.11.0 oder neuer aktualisieren, diese Karte in HACS entfernen (von Hand
+> installiert: den Eintrag unter Einstellungen → Dashboards → Ressourcen und die Datei in
+> `/config/www/` löschen) und die Integration neu laden oder Home Assistant neu starten. An den
+> Dashboards ändert sich nichts, der Kartentyp bleibt `custom:eq3-max-thermostat-card`.
+> Anleitung: [Handbuch, Thermostatkarte](https://ma-schmitz.github.io/eq3_max/de/handbuch/karte/).
+> Fehler und Wünsche bitte bei [eq3_max](https://github.com/ma-schmitz/eq3_max/issues) melden.
+
 Eine Lovelace-Karte für MAX!-Heizkörper- und Wandthermostate der Integration
 [eq3_max](https://github.com/ma-schmitz/eq3_max) (braucht **eq3_max 0.8.0** und **Home Assistant 2026.8** oder neuer).
 

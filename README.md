@@ -2,6 +2,17 @@
 
 **English** · [Deutsch](README.de.md)
 
+> **The card has moved.** Since **eq3_max 0.11.0** it ships with the integration
+> [eq3_max](https://github.com/ma-schmitz/eq3_max), which enters it as a dashboard resource
+> itself. This repository is no longer developed; 0.1.7 is the last version here.
+>
+> **Moving:** update eq3_max to 0.11.0 or newer, remove this card in HACS (installed by hand:
+> delete the entry under Settings → Dashboards → Resources and the file in `/config/www/`) and
+> reload the integration or restart Home Assistant. Nothing changes in the dashboards, the card
+> type stays `custom:eq3-max-thermostat-card`.
+> Guide: [manual, thermostat card](https://ma-schmitz.github.io/eq3_max/handbuch/karte/).
+> Please report bugs and wishes at [eq3_max](https://github.com/ma-schmitz/eq3_max/issues).
+
 A Lovelace card for eQ-3 MAX! radiator and wall thermostats of the
 [eq3_max](https://github.com/ma-schmitz/eq3_max) integration (requires **eq3_max 0.8.0** and **Home Assistant 2026.8** or newer).
 
